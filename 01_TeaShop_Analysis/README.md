@@ -1,6 +1,6 @@
 
 # ☕ Tea Shop Sales Analysis
-## Excel + SQL + Power BI | One Project, Three Tools
+## Excel + SQL + Power BI + Python | One Project, Four Tools
 
 Analyzed 100 days of tea shop sales to find what drives revenue:
 weather, customer type, and daily profit/loss.
@@ -55,10 +55,25 @@ Skills: SELECT, WHERE, GROUP BY, ORDER BY, SUM, AVG, COUNT
 
 Skills: Get Data, Slicer, Card, Bar Chart, Pie Chart, Data Labels, Formatting
 
+## 4. Python Analysis
+**File:** `TeaShop_Python_Analysis.ipynb`
+**Tool:** Python, Pandas, Matplotlib, Google Colab
+
+Loaded real 100-day Excel data using `pd.read_excel()`.
+
+Key results matched Excel, SQL and Power BI:
+- Total Revenue: ₹96,480 | Total Cups: 4,824
+- Revenue by Weather: SUNNY ₹46,700, CLOUDY ₹25,580, RAINY ₹24,200
+- Payment Method: Cash 42, UPI 36, Card 22 transactions
+- Rainy days: Regular customers visited 19 times vs New only 4 times
+- Average cups per rainy visit: Regular 52.11, New 55.00
+- Insight: Regular total is higher because they visit more often in rain, not because they buy more per visit
+
+Skills: Pandas DataFrame, read_excel, groupby, sum, mean, count, value_counts, Matplotlib bar chart
 ---
 
 ## 🛠️ Tools Used
-Excel ✅ | SQL ✅ | Power BI Desktop ✅ | Python - Next
+Excel ✅ | SQL ✅ | Power BI Desktop ✅ | Python ✅
 
 ## 👤 Author
 Raj Kumar Bhagat

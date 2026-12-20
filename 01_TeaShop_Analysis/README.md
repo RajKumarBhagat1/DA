@@ -70,6 +70,7 @@ Key results matched Excel, SQL and Power BI:
 - Insight: Regular total is higher because they visit more often in rain, not because they buy more per visit
 
 Skills: Pandas DataFrame, read_excel, groupby, sum, mean, count, value_counts, Matplotlib bar chart
+
 ---
 
 ## 🛠️ Tools Used

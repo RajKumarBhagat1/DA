@@ -43,3 +43,19 @@ Slicers: Region and Category for interactive filtering
 Orange bars highlight problem areas: Furniture and Central region
 
 Skills: DAX SUM, DIVIDE, Card Visual, Column Chart, Line Chart, Slicer, Data Labels, Conditional Bar Color
+## Python Analysis
+**File:** `Superstore_Python_Analysis.ipynb`
+**Tool:** Google Colab, Pandas, Matplotlib
+
+Loaded 10,194 orders with Pandas read_csv.
+Groupby analysis for Category, Sub-Category, Region, Segment and Year.
+Date conversion with pd.to_datetime dayfirst=True, year extraction with dt.year.
+
+![Category Profit](Superstore_Python_Category_Profit.png)
+![Region Profit](Superstore_Python_Region_Profit.png)
+![Year Sales](Superstore_Python_Year_Sales.png)
+
+Results matched Excel, SQL and Power BI exactly.
+Orange bars highlight problem areas: Furniture category and Central region.
+
+Skills: Pandas read_csv, groupby, agg, sort_values, to_datetime, Matplotlib bar chart, line chart

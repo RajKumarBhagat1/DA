@@ -12,3 +12,25 @@ Key Insights:
 - Central margin 7.9% lowest, West profit highest
 - Technology profit 146,543 highest
 - Sales dipped in 2024, then grew to 745,568 in 2026
+## SQL Analysis
+**File:** `Superstore_SQL_Queries.sql`
+**Tool:** MySQL Workbench
+
+Loaded 10,194 orders into MySQL table `orders` in database `superstore`.
+
+Queries written:
+- Total Sales and Profit verification
+- Category wise Sales, Profit and Margin
+- Sub-Category loss with average discount
+- Region wise Profit and Margin
+- Segment wise Profit and Margin
+- Year wise Sales trend using STR_TO_DATE and YEAR
+
+Results matched Excel pivot exactly:
+- Technology profit 146,544, Furniture margin only 2.6%
+- Tables loss -17,753, average discount 25.8%
+- West region profit 110,799, Central margin 7.9% lowest
+- Consumer segment profit highest, Home Office margin 14.0% highest
+- Sales dipped in 2024, then grew to 745,567 in 2026
+
+Skills: SELECT, SUM, AVG, ROUND, GROUP BY, ORDER BY, LIMIT, STR_TO_DATE, YEAR

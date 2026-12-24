@@ -34,3 +34,12 @@ Results matched Excel pivot exactly:
 - Sales dipped in 2024, then grew to 745,567 in 2026
 
 Skills: SELECT, SUM, AVG, ROUND, GROUP BY, ORDER BY, LIMIT, STR_TO_DATE, YEAR
+## Power BI Dashboard
+![Power BI Dashboard](Superstore_PowerBI_Dashboard.png)
+
+Measures: Total Sales, Total Profit, Profit Margin %
+Visuals: KPI Cards, Profit by Category, Profit by Region, Sales Trend by Year
+Slicers: Region and Category for interactive filtering
+Orange bars highlight problem areas: Furniture and Central region
+
+Skills: DAX SUM, DIVIDE, Card Visual, Column Chart, Line Chart, Slicer, Data Labels, Conditional Bar Color

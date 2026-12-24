@@ -15,25 +15,24 @@ Rainy days Regular customers visited 19 times vs New only 4 times.
 
 Files inside: Excel dashboard, SQL queries, Power BI dashboard, Python notebook
 
-### 02. Superstore Sales Analysis - In Progress
-**Excel + SQL + Power BI + Python | 10,195 Orders**
+### 02. Superstore Sales Analysis
+**Excel + SQL + Power BI + Python | 10,194 Orders | Sales 2,326,534 | Profit 292,297 | Margin 12.6%**
 
-Total Sales: 2,326,534 | Total Profit: 292,297 | Profit Margin: 12.6%
+Furniture margin only 2.6%. Tables loss -17,753 with 25.8% average discount.
+West region profit highest, Central margin 7.9% lowest.
+Sales dipped in 2024, then grew to 745,567 in 2026.
 
-Initial findings:
-- Technology profit highest: 146,543
-- Furniture sales high but profit low: 19,730, margin only 2.6%
-- Tables sub-category in loss: -17,753 with 25.8% average discount
+👉 [Open Superstore Project](./02_Superstore_Analysis/README.md)
 
-Folder and full analysis coming soon.
+Files inside: Excel dashboard, SQL queries, Power BI dashboard, Python notebook
 
 ---
 
 ## Skills
-- **Excel:** Cleaning, Formulas, Pivot Tables, Dashboard ✅
-- **SQL:** SELECT, WHERE, GROUP BY, SUM, AVG, COUNT ✅
-- **Power BI:** Slicer, KPI Cards, Bar Chart, Pie Chart ✅
-- **Python:** Pandas, read_excel, groupby, Matplotlib ✅
+- **Excel:** Cleaning, Formulas, Pivot Tables, Pivot Charts, Dashboard ✅
+- **SQL:** SELECT, WHERE, GROUP BY, ORDER BY, SUM, AVG, ROUND, LIMIT, STR_TO_DATE ✅
+- **Power BI:** DAX Measures, KPI Cards, Slicer, Bar Chart, Line Chart ✅
+- **Python:** Pandas, read_csv, groupby, agg, to_datetime, Matplotlib ✅
 - **Tableau:** Planned
 
 ## Author
